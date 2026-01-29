@@ -1,4 +1,1 @@
-
-
-hello first commit 
-first changes
+hello its my first day of learning git 
